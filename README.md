@@ -29,6 +29,8 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## PICTURES & VIDEO [Teacher's POV]
 <img width="1920" height="1080" alt="Chalkwave AI — Real-Time Voice-to-Visual Classroom - Google Chrome 21-12-2026 15_52_00" src="https://github.com/user-attachments/assets/b8a74d5b-dadc-4d9b-82b4-10f8d65c3c67" />
+
+## In Video
 https://github.com/user-attachments/assets/884562d5-3e42-40e1-94de-fd87690af423
 
 ## [Student's POV]
