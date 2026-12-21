@@ -22,3 +22,14 @@ Open [http://localhost:3000](http://localhost:3000).
 - `npm run start` — Starts production Next.js + Socket.IO server.
 - `npm run typecheck` — TypeScript check (`tsc --noEmit`).
 - `npm run test` — Runs Vitest unit tests (schemas, SVG sanitizer, safe math plotter, voice trigger engine, room store).
+
+
+
+
+
+## PICTURES & VIDEO [Teacher's POV]
+<img width="1920" height="1080" alt="Chalkwave AI — Real-Time Voice-to-Visual Classroom - Google Chrome 21-12-2026 15_52_00" src="https://github.com/user-attachments/assets/b8a74d5b-dadc-4d9b-82b4-10f8d65c3c67" />
+https://github.com/user-attachments/assets/884562d5-3e42-40e1-94de-fd87690af423
+
+## [Student's POV]
+<img width="1920" height="1080" alt="New tab - Google Chrome 21-12-2026 15_58_48" src="https://github.com/user-attachments/assets/923e71c0-b1e1-4148-9fa7-17f886b986fa" />
