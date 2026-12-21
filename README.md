@@ -1,4 +1,4 @@
-# Chalkwave AI
+# Chalkwave AI Prototype
 
 Real-time classroom webapp that listens to a teacher's voice (or typed fallback input) and generates topic-appropriate visuals—notes, LaTeX equations, Mermaid diagrams, Recharts data charts, interactive math function plots, timelines, comparison tables, sanitized SVG illustrations, code walkthroughs, quick comprehension polls, and optional Gemini AI illustrations—onto both the classroom **Smartboard (Host)** and every **Student Screen** via live room-code sharing.
 
