@@ -5,9 +5,9 @@ Real-time classroom webapp that listens to a teacher's voice (or typed fallback 
 ## Quick Start
 
 ```Powershell
-npm install
-copy .env.example .env.local   # optional: add GEMINI_API_KEY for live Gemini AI
-npm run dev
+cd [save everything above in a folder and paste its location here]
+copy .env.example .env.local   # Optional: add GEMINI_API_KEY for live Gemini AI
+npm run start
 ```
 
 Open [http://localhost:3000](http://localhost:3000).
